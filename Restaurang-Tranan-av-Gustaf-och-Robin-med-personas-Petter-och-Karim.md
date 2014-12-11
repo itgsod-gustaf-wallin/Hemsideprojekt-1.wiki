@@ -1,6 +1,6 @@
-Planering
+# Planering
 
-1.1: Vi väljer matbranschen som femstjärnig Restaurang Tranan. Våra priser reducerar våra/vår kunder/målgrupp till riktigt rika typer och firande företag/personer.
+## 1.1: Vi väljer matbranschen som femstjärnig Restaurang Tranan. Våra priser reducerar våra/vår kunder/målgrupp till riktigt rika typer och firande företag/personer.
 
 1.2: Det är rika snobbar som har råd med att äta fint som kommer ha den större delen av tillgången till vår site. Standarden kommer att vara hög med ändå inte eftersom att första synen på hemsidan är viktigast. Om tittaren accepterar det så kommer den inte tänka på mindre displayfel.
 
