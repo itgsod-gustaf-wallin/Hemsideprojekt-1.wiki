@@ -1,0 +1,35 @@
+Planering
+
+1.1: Vi väljer matbranschen som femstjärnig Restaurang Tranan. Våra priser reducerar våra/vår kunder/målgrupp till riktigt rika typer och firande företag/personer.
+
+1.2: Det är rika snobbar som har råd med att äta fint som kommer ha den större delen av tillgången till vår site. Standarden kommer att vara hög med ändå inte eftersom att första synen på hemsidan är viktigast. Om tittaren accepterar det så kommer den inte tänka på mindre displayfel.
+
+Vad har de i gemensamt? Pengar. De utmärks på antingen att de är nyfikna på hur mycket de kan smälla på en måltid, att om maten smakar bättre ju mer man betalar för den eller att de känner sig så pass fina att de inte vill synas på billigare matställen och ser detta som deras standard.
+
+Det som är målet för tittaren på vår site är att kunna hitta vår restaurang/restauranger (beroende på vår vinst) samt boka tid vid öppna platser. Så sammanfattat vill de hitta oss och boka platser online eftersom att det skulle förmodligen vara dyrare att göra på plats (inte för att pengar är ett problem för vår målgrupp).
+
+
+Personas:
+
+Petter är en fet skrynklig gammal 65-årig man som har lyckats med sitt liv, han äger då ett eget företag och tjänar riktigt mycket pengar. Han har ingen egen familj men på jobbet är han omringad av vänliga, trevliga och lojala anställda som ser upp till honom. Som vinnare i det långa finanskrigen så har han etablerat en stadig inkomstkurva och har mer pengar än vad han kan göra sig av med fast han lagar fortfarande mat hemma. Petter skulle kunna äta ute när som helst med hans budget och han skulle hoppa på första bästa chans att göra det.
+
+Karim är en 30-årig man som har haft det relativt svårt i livet. Till att börja med så blev han tvungen att flytta in i Sverige efter att ha upplevt svårigheter i sitt hemland. När han väl kom hit så lade han märke till att det var svårt att få jobb och ett yrke i helhet. Så han bestämde sig för att tigga fram pengar så att han åtminstone kunde äta. Han hade dock inga kontaktpersoner så han fick göra allt på egen hand. Men det betydde också att han inte behövde tänka på andra och fokusera på sig själv. Han har tillräckligt med pengar för att klara sig men inte i närheten för att äta fint någon gång.
+
+
+Scenarios:
+Petter
+En vacker dag fick Petters företag en viktig köpare. Handlingen gick bra och Petter var så glad över den stora vinsten att han bestämde sig för att fira med att bjuda in alla hans bästa arbetare för att alla äta sig mätta i den bästa restaurangen i närheten. Petter tittade omkring snabbt på nätet och hittade Restaurang Tranan på söklistan. Han läste lite om deras mat och menyer och allt såg lovande ut. Han gick in till beställningsmenyn och bokade platser åt sina arbetare och de alla åt bra den kvällen.
+
+En av Petters arbetare hade tittat lustfullt på honom hela tiden den senaste månaden och de satte sig och diskuterade ett möte. Efter den galet trevliga restaurangfesten häromdan av den där andra företagschefen så tyckte Petter att de skulle äta middag där och diskutera lite. Den anställda blev så klart överlyckligt, bokade plats med chefen och hade en trevlig natt.
+
+
+Karim
+Men en dag under sin vanliga plats bredvid tunnelbanastationen så hittade han en lott som då var helt oanvänd. Han bestämde sig för att testa oddsen och skrapade då den lotten. Lite senare under dagen när han var på väg hem så gick han då igenom tv affären som då visade upp en tv. Och som tur var så var också lotto programmet uppe vid samma period och det visade sig att Karims lott hade vunnit honom 100 miljon svenska kronor. Han valde att fira sin vinst med att köpa en lyxig villa, inreda med flotta fotöljer samt hitta ett annat ställe att äta på en hans gamla korvkioskar. Med hans nyköpta dator och en lång och intensiv IT-lektion av supporthjälpen i affären så hittade Karim Restaurang Tranan på Google. Med grunderna till Internet lärda så gick han vidare till att beställa en plats och äta fint som han alltid hade velat.
+
+KASTAT EXEMPEL:  Karim satt då en dag vid sin vanliga station och gjorde sitt gamla vanliga då han lade märke till en man som lade något annan än pengar i Karims tiggarhatt. Det visade sig vara ett brev med ett telefonnummer i. Efter sitt pass så gick han runt och frågade olika personer ifall han kunde få låna en telefon men det var lättare sagt än gjort. Efter flera försök så lyckades han faktiskt få tag på en person villig nog att låna ut honom en mobil. Han tog då fram brevet och ringde numret. Karim kunde inte det svenska språket så utförligt så han försökte på det språk han kunde näst bäst, Engelska. Som tur var så svarade personen med samma språk. Det visade sig att en skola hade ett projekt där de hjälpte tiggare få en dag där de kunde ta det lugnt och besöka en av de finare restauranger i staden. Karim tackade självklart ja och fick ett jobb på Restaurang Tranan som lastbärare. Det var hårt arbete men tillslut fick 
+
+
+1.3: Gjort och fotograferat på Robins mobil samt sparas originalen i mitt SYSTEM block.
+
+1.4: 
+
