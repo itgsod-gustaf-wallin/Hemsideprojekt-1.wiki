@@ -8,6 +8,7 @@ Vad har de i gemensamt? Pengar. De utmärks på antingen att de är nyfikna på 
 
 Det som är målet för tittaren på vår site är att kunna hitta vår restaurang/restauranger (beroende på vår vinst) samt boka tid vid öppna platser. Så sammanfattat vill de hitta oss och boka platser online eftersom att det skulle förmodligen vara dyrare att göra på plats (inte för att pengar är ett problem för vår målgrupp).
 
+![fghjkl](https://github.com/itgsod-gustaf-wallin/Hemsideprojekt-1/blob/master/misc/Forstasida.JPG)
 
 Personas:
 
