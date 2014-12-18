@@ -60,3 +60,5 @@ Feedback Gustaf och Robin: Feedback Felix, Sandro: LÄR ER SVENSK GRAMMATIK. Att
 ## 2.1:
 Vi ska nu börja kommentera vad vi har uppdaterat i Wiki:n/Drive Dokumentet oftare och göra commits då och då som håller sig kortfattade.
 
+## 2.2:
+Nu är det ett måste att både kommentera och förklara varför man gör ändringar i mock-up:en eller Wiki:n så att de (den) andra i gruppen inte blir förvirrade och håller sig därmed informerade.
