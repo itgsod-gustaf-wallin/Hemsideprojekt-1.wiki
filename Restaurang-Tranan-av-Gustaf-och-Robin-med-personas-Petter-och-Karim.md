@@ -57,5 +57,6 @@ Feedback Felix, Sandro: En persona passar inte målgruppen men eftersom han “b
 Feedback Gustaf och Robin: Feedback Felix, Sandro: LÄR ER SVENSK GRAMMATIK. Att stava rätt hjälper också :D
 
 
-
+## 2.1:
+Vi ska nu börja kommentera vad vi har uppdaterat i Wiki:n/Drive Dokumentet oftare och göra commits då och då som håller sig kortfattade.
 
