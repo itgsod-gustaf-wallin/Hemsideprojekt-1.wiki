@@ -69,3 +69,6 @@ Projektet har gått, för det mesta, utan problem. Idéerna och kreativiteten ti
 Samarbete i gruppen har varit mediokert, alltså ingenting utstående varken bra eller dåligt. Men med den logiken så borde man ju kalla det för ett positivt samarbete. Tillbaka till arbetet, vi hade ett scenario till Karim som vi var tvungna att lämna. Vi hade skrivit riktigt långt på det men märkte inte förrän det var försent att Karim inte använde hemsidan för att gör sin beställning och detta gjorde scenariot oanvändbart.
 
 Som en summering av allting så har det varit ett riktigt bra arbete, mycket dedikering därtill men Wiki:n måste kollas då och då efter fel som ska bli ihågkomna med en kommentar eller i en commit. Det är också viktigt nu att vi förklarar inte bara grundligt utan tydligt vad som var problemet, hur man fixade det och varför.
+
+## 3.2:
+Självbedömning x2 = klara
