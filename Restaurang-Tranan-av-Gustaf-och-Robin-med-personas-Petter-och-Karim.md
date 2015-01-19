@@ -66,9 +66,10 @@ Nu är det ett måste att både kommentera och förklara varför man gör ändri
 ## 3.1:
 Projektet har gått, för det mesta, utan problem. Idéerna och kreativiteten till våra scenarior, personas, osv kom naturligt och utan stress. Vi hade också sedan tidigare en bra bild på hur hemsidan skulle se ut. Kortfattat så hade vi inte så svårt att komma på arbetet innan det var skrivet. Men eftersom att våran Wiki blev skriven så snabbt så kan man alltid hitta små stavnings/grammatik fel här och där så det är värt att kolla där då och då. Inte bara Wiki:n, mock-up:en och flödesschemat är inte heller helt felfritt så det kan kollas två gånger för att vara säker.
 
+
+## PRELIMINÄR SJÄLVBEDÖMNING
 Samarbete i gruppen har varit mediokert, alltså ingenting utstående varken bra eller dåligt. Men med den logiken så borde man ju kalla det för ett positivt samarbete. Tillbaka till arbetet, vi hade ett scenario till Karim som vi var tvungna att lämna. Vi hade skrivit riktigt långt på det men märkte inte förrän det var försent att Karim inte använde hemsidan för att gör sin beställning och detta gjorde scenariot oanvändbart.
 
 Som en summering av allting så har det varit ett riktigt bra arbete, mycket dedikering därtill men Wiki:n måste kollas då och då efter fel som ska bli ihågkomna med en kommentar eller i en commit. Det är också viktigt nu att vi förklarar inte bara grundligt utan tydligt vad som var problemet, hur man fixade det och varför.
 
 ## 3.2:
-Självbedömning x2 = klara
